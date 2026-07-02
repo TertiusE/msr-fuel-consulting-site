@@ -7,7 +7,7 @@ export const company = {
   phone: "",
   serviceArea: "Ontario",
   primaryRegion: "Greater Toronto Area and Ontario",
-  url: "https://www.msrfuelconsulting.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.msrfuelconsulting.com",
   description:
     "Ontario fuel consulting and coordination for emergency diesel fuel fills, generator fuel support, Oil Burner Technician 1 (OBT-1) report coordination, TSSA coordination, variances, and fuel compliance documentation.",
   disclaimer:
